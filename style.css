@@ -1,0 +1,30 @@
+:root{--cream:#FFF4E6;--ink:#3B2A5A;--pink:#E23D7A;--pink-soft:#FFE3EC;--yellow:#FFC93C;--mint:#0F9E83;--mint-soft:#E9F6F2;--muted:#7D6C5B;--line:#F0DCC8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);background-image:radial-gradient(#FFD3E2 1.6px,transparent 1.6px);background-size:26px 26px;color:var(--ink);font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","M PLUS Rounded 1c","Yu Gothic",Meiryo,sans-serif;line-height:1.85;font-size:16px}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+.card{background:#fff;border:2px solid var(--line);border-radius:24px;padding:28px 24px;box-shadow:0 6px 0 #E6D2BE;margin-bottom:24px}
+header.hero{text-align:center}
+header.hero img{width:128px;height:128px;border-radius:28px;box-shadow:0 6px 0 #E6D2BE}
+h1{font-size:1.7rem;margin:.4em 0 .1em;line-height:1.4}
+h2{font-size:1.2rem;margin:1.8em 0 .4em;padding-left:.6em;border-left:6px solid var(--pink);line-height:1.5}
+h2:first-child{margin-top:0}
+h3{font-size:1.02rem;margin:1.3em 0 .2em;color:var(--pink)}
+p{margin:.4em 0 .8em}
+ul,ol{padding-left:1.4em;margin:.4em 0 .8em}
+li{margin:.2em 0}
+a{color:#1F5BA8;text-underline-offset:3px}
+.lead{color:var(--muted);margin:0}
+.tag{display:inline-block;background:var(--mint-soft);color:#0A6E5B;border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:bold}
+.btn{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;font-weight:bold;border-radius:999px;padding:10px 26px;box-shadow:0 4px 0 #A8235A;margin:6px 4px}
+.btn.sub{background:var(--yellow);color:var(--ink);box-shadow:0 4px 0 #D99A12}
+.note{background:var(--pink-soft);border-radius:14px;padding:12px 16px;font-size:.95rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{white-space:nowrap;width:9em}
+nav.crumb{font-size:.9rem;margin-bottom:12px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:8px 16px 32px}
+footer a{color:var(--muted)}
+.app{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit}
+.app img{width:72px;height:72px;border-radius:16px;flex:none}
+.app strong{font-size:1.1rem}
